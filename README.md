@@ -1,6 +1,16 @@
 # The Compendium
 
-Seven puzzle volumes in one place, including Causeway (word ladder), Reckoner (number grid), Skein (word snake) and Winnow (categories).
+Seven puzzle volumes in one offline HTML download.
+
+| Volume | Puzzle |
+| --- | --- |
+| Causeway | Change letters to build a word ladder. |
+| Unpick | Learn and solve cryptic clues. |
+| Longhand | Deduce a seven-letter word. |
+| Reckoner | Fill a number grid using logic constraints. |
+| Skein | Trace themed word paths through a grid. |
+| Winnow | Sort sixteen words into four categories. |
+| Cyphr | Crack a substitution cipher. |
 
 **Open it:** https://connex222.github.io/COMPENDIUM/
 
